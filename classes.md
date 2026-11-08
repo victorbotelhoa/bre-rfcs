@@ -58,5 +58,5 @@ class Animal parent { ... }
 
 class Events final { ... }
 
-class Math static public final { ... }
+class Math2 static public extends Math final { ... }
 ```
