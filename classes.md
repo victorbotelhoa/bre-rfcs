@@ -54,9 +54,9 @@ class Dog extends Animal {
     bark() {}
 }
 
-class std namespace {
-    class io namespace {
-        print(message) {}
-    }
-}
+class Animal parent { ... }
+
+class Events final { ... }
+
+class Math static public final { ... }
 ```
