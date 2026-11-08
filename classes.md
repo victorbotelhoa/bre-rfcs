@@ -3,11 +3,15 @@
 class Player {
     public name = "Victor"
     private #int age = 16
-
+    #Player n, a {
+      name = n
+      age = a
+    } // or #Player(n, a) {...}
     public speak() {}
     private attack() {}
     public readonly getName() {}
     private readonly #string getSecret() {}
+
 }
 
 class Player public {
@@ -59,4 +63,16 @@ class Animal parent { ... }
 class Events final { ... }
 
 class Math2 static public extends Math final { ... }
+
+
+// inst
+
+new #Player player("bob", 15)
+new #Player player "bob", 15
+nox #Player player("bob", 15)
+nox #Player player "bob", 15
+
+new player = Player("bob", 1)
+nox player = Player("bob", 1)
+
 ```
