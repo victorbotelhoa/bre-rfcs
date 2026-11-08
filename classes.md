@@ -49,12 +49,17 @@ class Math2 static extends Math {
 class Animal {
     public name = ""
 
-    constructor(name) {}
+    #Animal(n) { name = name }
 
     speak() {}
 }
 
 class Dog extends Animal {
+
+    #Dog() { 
+
+    self#Animal("Dog")
+}
     bark() {}
 }
 
