@@ -11,4 +11,9 @@ proto list[="Anna"=] // ["Anna", "Anna"]
 
 proto list[=typeof this == #int, "Anna"=] // [10, 50, "Anna"]
 
+new List = [10, 90]
+new List2 = [...list, 80]
+
+proto List2 // [10, 90, 80]
+
 ```
