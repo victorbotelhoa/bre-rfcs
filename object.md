@@ -8,20 +8,25 @@ new obj = {
     }
 } // or with nox
 
-proto obj.name
-proto obj.age
+print obj.name
+print obj.age
 
 obj:ask()
 
-proto obj["name"]
+print obj["name"]
 obj["ask"]()
 
 new #object obj = {
     name: "john"
     age: 26
-    ask: #void () { 
-        proto `Hi! my name is {self.name}` 
-    }
+}
+obj.say = #void function():
+    print self.name;
+
+obj:say()
+
+// obj.say() return a SyntaxError.
+
 }
 
 ```
