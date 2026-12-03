@@ -77,6 +77,6 @@ nox #Player player "bob", 15
 new player = Player("bob", 1)
 nox player = Player("bob", 1)
 
-[behavior?][static? class [visibility?] [extends?] {}
+[behavior?][static?] class [visibility?] [extends?] {}
 
 ```
