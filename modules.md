@@ -2,38 +2,38 @@
 
 // Forward import, Script needs the req capatibility.
 
-// Globally
-// Lib
-import "json"
-// Module
-import "module.bre"
+can req
 
+// [namespace][namespace three or module]
+import compiler.codegen // "codegen" se torna um símbolo utilizável, pois é o último identificador declarado pelo módulo.
+codegen:compile()
 
-// With namespace
-import "json" as json
-import "module.bre" as module
+import * from compiler.codegen // o namespace "codegen" é desempacotado e todas as exportações são expostas para o escopo global.
 
-// Selection
+import compiler.codegen as cg // Renomeando o namespace "codegen" para "cg"
 
-// By Identifiers (needs marked with export)
+// ================ Selection ================
 
-import Resolver, unpack, Encoder from "json"
-import Player, UserType from "module.bre"
+// ---- By Identifiers (needs marked with export) ----
 
-// By types
+import Resolver, unpack, Encoder from bre.json // por ter seleção, "json" não se torna um símbolo utilizável.
+
+// ---- By types  (needs marked with export) ----
 
 import #class, #function from "json"
 
-// Creating a module
+// ================ Creating a module ================
 
-module mymodule
+package user.modules
 
 export function foo() {}
 export class Player {}
 export nox version = 3
 
-// Globally
+package user.modules.math
 
-global module mymodule
+export function foo(a, b) {}
+export class Player {}
+export nox version = "1.0.0"
 
 ```
