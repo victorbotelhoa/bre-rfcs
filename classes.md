@@ -32,7 +32,7 @@ class Player private {
     #string getSecret() {}
 }
 
-class Math static {
+static class Math  {
     public readonly #double PI = 3.14159
 
     public #int sum(a, b) {
@@ -40,7 +40,7 @@ class Math static {
     }
 }
 
-class Math2 static extends Math {
+static class Math2 extends Math {
     public #int multiply(a, b) {
         return a * b
     }
@@ -49,25 +49,22 @@ class Math2 static extends Math {
 class Animal {
     public name = ""
 
-    #Animal(n) { name = name }
+    #Animal(#string name) { name = name }
 
     speak() {}
 }
 
 class Dog extends Animal {
-
     #Dog() { 
-
-    self#Animal("Dog")
-}
+       #Animal("Dog")
+    }
     bark() {}
 }
 
-class Animal parent { ... }
+parent class Animal  { ... }
 
-class Events final { ... }
+final class Events  { ... }
 
-class Math2 static public extends Math final { ... }
 
 
 // inst
@@ -79,5 +76,7 @@ nox #Player player "bob", 15
 
 new player = Player("bob", 1)
 nox player = Player("bob", 1)
+
+[behavior?][static? class [visibility?] [extends?] {}
 
 ```
